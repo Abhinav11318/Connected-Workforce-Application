@@ -1,0 +1,25 @@
+📌 Overview
+
+The Connected Workforce Website is a full-stack web application developed as a B.Tech engineering project between May and July 2024. Inspired by Tata Steel’s industry-leading digital safety and smart manufacturing initiatives, this prototype demonstrates how centralized data management and real-time personnel tracking can enhance workplace safety, operational visibility, and emergency response across large industrial facilities.
+
+🚀 Key Features
+
+• Corporate-Style User Interface: Designed a clean, responsive frontend modeled after Tata Steel’s corporate aesthetic using HTML5, CSS3, and JavaScript, ensuring intuitive navigation for safety officers and administrators.
+• Dynamic Employee Search: Implemented a fast, responsive search module that allows authorized users to instantly query and retrieve critical employee metadata—including Employee ID, Full Name, Department, and Live Location.
+• Live Location Simulation: Simulated real-time workforce location tracking across plant zones to demonstrate proactive safety monitoring and rapid incident localization.
+• Centralized Data Management: Built and managed a structured relational database containing a sample dataset of 100+ employees, showcasing scalable storage and retrieval of workforce records.
+
+🛠️ Tech Stack
+
+• Frontend: HTML5, CSS3, JavaScript
+• Backend: PHP (Server-Side Scripting)
+• Database: MySQL
+• Local Server Environment: XAMPP Control Panel
+
+⚙️ Setup & Installation
+
+1. Clone this repository into your XAMPP htdocs directory (C:\xampp\htdocs\).
+2. Launch the XAMPP Control Panel and start the Apache and MySQL modules.
+3. Open phpMyAdmin, create a new database, and import the provided .sql file containing the 100-employee dataset.
+4. Update the database credentials in the PHP configuration file if necessary.
+5. Navigate to http://localhost/your-project-folder-name in your browser to launch the application.
